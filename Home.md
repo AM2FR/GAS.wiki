@@ -1,3 +1,3 @@
 # Index
 
-Hello, GAS!
+[Hello, GAS!](https://github.com/AM2FR/GAS/blob/master/Hello%2C%20GAS!)
